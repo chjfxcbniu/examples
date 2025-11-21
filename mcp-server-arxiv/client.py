@@ -9,7 +9,6 @@ Usage:
     export MCP_SERVER_URL=https://your-server-url/sse
     uv run client.py
 """
-
 # /// script
 # requires-python = ">=3.11"
 # dependencies = [

@@ -15,7 +15,7 @@ To run this MCP server on Unikraft Cloud:
 
 1. Install the [`kraft` CLI tool](https://unikraft.org/docs/cli/install) and a container runtime engine (for example, Docker).
 
-2. Clone the [`examples` repository](https://github.com/unikraft-cloud/examples) and `cd` into the `examples/mcp-server-arxiv/` directory:
+1. Clone the [`examples` repository](https://github.com/unikraft-cloud/examples) and `cd` into the `examples/mcp-server-arxiv/` directory:
 
 ```bash
 git clone https://github.com/unikraft-cloud/examples
@@ -115,5 +115,5 @@ The ArXiv MCP Server provides the following tools:
 
 * [ArXiv MCP Server Documentation](https://github.com/blazickjp/arxiv-mcp-server)
 * [Model Context Protocol](https://modelcontextprotocol.io/)
-* [Unikraft Cloud Documentation](https://unikraft.cloud/docs/)
+* [Unikraft Cloud Documentation](https://unikraft.com/docs/)
 * [Building `Dockerfile` Images with `Buildkit`](https://unikraft.org/guides/building-dockerfile-images-with-buildkit)
